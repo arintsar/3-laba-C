@@ -1,2 +1,3 @@
-#Bresenham
-Bresenham 
+# Bresenham
+
+Bresenham implementation in C.
